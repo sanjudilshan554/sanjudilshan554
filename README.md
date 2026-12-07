@@ -148,11 +148,6 @@ Production-ready foundation with tenant provisioning, isolation and admin toolin
   <img src="https://streak-stats.demolab.com?user=sanjudilshan554&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=FF6EC7&currStreakLabel=36BCF7" alt="streak" />
 </p>
 
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjudilshan554&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117&color=36BCF7&line=36BCF7&point=FF6EC7" width="100%" alt="activity graph" />
-</p>
-
 <!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
 <p align="center">
   <picture>
